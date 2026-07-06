@@ -159,18 +159,6 @@ Script kiểm tra sự tồn tại của `mitbih_train.csv`, `mitbih_test.csv`, 
 
 Dataset MIT-BIH mất cân bằng lớp, project xử lý bằng class weights trong `CrossEntropyLoss`. Class weights chỉ tính từ train set để tránh data leakage.
 
-## 10. Output phục vụ Word/PPT
-
-Sau khi chạy pipeline, các kết quả chính nằm ở:
-
-- `outputs/checkpoints/`: checkpoint tốt nhất của từng model.
-- `outputs/metrics/`: history, metrics test, confusion matrix, bảng so sánh model.
-- `outputs/figures/`: loss/accuracy/confusion matrix/uncertainty plots.
-- `outputs/reports/experiment_summary.md`: tóm tắt thực nghiệm để đưa vào báo cáo hoặc slide.
-- `notebooks/experiment_summary.ipynb`: notebook tổng hợp kết quả, không train lại model.
-
-README không ghi kết quả cụ thể khi chưa có train/evaluate thật. Kết luận model tốt nhất chỉ nên lấy từ `outputs/metrics/model_comparison.csv` sau khi chạy thực nghiệm.
-
-## 11. Ghi chú y tế
+## 10. Ghi chú y tế
 
 Hệ thống chỉ dùng cho mục đích học tập và thực nghiệm, không thay thế kết luận chẩn đoán của bác sĩ.
